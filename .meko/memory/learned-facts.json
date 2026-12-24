@@ -30,7 +30,7 @@
     "source": "explicit"
   },
   {
-    "id": "mem-10d14245",
+    "id": "mem-513bf3e4",
     "key": "profile-component-pattern",
     "value": "Use Compound Component pattern for UserProfileComponent per ADR-001",
     "tags": [
@@ -39,8 +39,8 @@
       "adr-001"
     ],
     "agent": "claude-code",
-    "session_id": "sess-1798107215020",
-    "timestamp": "2026-12-24T10:13:35.022Z",
+    "session_id": "sess-1798121496823",
+    "timestamp": "2026-12-24T14:11:36.825Z",
     "confidence": 1,
     "source": "explicit"
   }
