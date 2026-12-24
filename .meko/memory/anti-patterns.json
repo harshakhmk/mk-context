@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ap-001",
+    "pattern": "document.getElementById|document.querySelector",
+    "message": "Direct DOM manipulation in React is forbidden; use refs or declarative state.",
+    "severity": "error",
+    "standard": "standards/style-guide.md"
+  },
+  {
+    "id": "ap-002",
+    "pattern": "throw new Error\\(",
+    "message": "Avoid throwing raw Error in business logic; return Result<T, E> per ADR-003.",
+    "severity": "warning",
+    "standard": "decisions/adr-003-auth-strategy.md"
+  },
+  {
+    "id": "ap-003",
+    "pattern": "SELECT .* FROM ",
+    "message": "Raw SQL in components/handlers is forbidden; use Prisma ORM per ADR-002.",
+    "severity": "error",
+    "standard": "decisions/index.yaml"
+  }
+]

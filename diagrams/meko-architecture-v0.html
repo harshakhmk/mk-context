@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meko v0: Fragmented Agent State (Before)</title>
+  <style>
+    :root {
+      --paper: #f5f5f5;
+      --paper-2: #ffffff;
+      --ink: #2d3142;
+      --muted: #6c7280;
+      --soft: #9ca3af;
+      --rule: #e2e4e9;
+      --accent: #bf4520;
+      --accent-tint: #fdf2ee;
+      --link: #2b59c3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 24px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'Geist', system-ui, sans-serif;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    .eyebrow {
+      font-family: 'Geist Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 32px;
+      font-weight: 400;
+      margin: 0 0 20px 0;
+      line-height: 1.15;
+    }
+    .card {
+      background: var(--paper-2);
+      border: 1px solid var(--rule);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    svg { width: 100%; height: auto; display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="eyebrow">ARCHITECTURE V0 · BEFORE MEKO</div>
+    <h1>Fragmented Agent State: Every Session Starts From Zero</h1>
+    <div class="card">
+      <svg viewBox="0 0 880 420" role="img" aria-labelledby="meko-architecture-v0-title meko-architecture-v0-desc" xmlns="http://www.w3.org/2000/svg">
+        <title id="meko-architecture-v0-title">Meko v0: Fragmented Agent State (Before)</title>
+        <desc id="meko-architecture-v0-desc">Three coding agents reading separate drifting rule files and producing inconsistent code with high rework.</desc>
+        <defs>
+          <marker id="arrow-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#6c7280" />
+          </marker>
+          <marker id="arrow-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#bf4520" />
+          </marker>
+        </defs>
+
+        <!-- Row 1: Drifting Rule Files -->
+        <rect x="40" y="36" width="200" height="64" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4,3" />
+        <text x="140" y="64" text-anchor="middle" font-family="Geist, sans-serif" font-size="14" font-weight="600" fill="#2d3142">CLAUDE.md</text>
+        <text x="140" y="84" text-anchor="middle" font-family="Geist Mono, monospace" font-size="11" fill="#6c7280">STALE RULES</text>
+
+        <rect x="340" y="36" width="200" height="64" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4,3" />
+        <text x="440" y="64" text-anchor="middle" font-family="Geist, sans-serif" font-size="14" font-weight="600" fill="#2d3142">.cursorrules</text>
+        <text x="440" y="84" text-anchor="middle" font-family="Geist Mono, monospace" font-size="11" fill="#6c7280">DRIFTED COPY</text>
+
+        <rect x="640" y="36" width="200" height="64" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4,3" />
+        <text x="740" y="64" text-anchor="middle" font-family="Geist, sans-serif" font-size="14" font-weight="600" fill="#2d3142">.codex/config</text>
+        <text x="740" y="84" text-anchor="middle" font-family="Geist Mono, monospace" font-size="11" fill="#6c7280">NO ADRS</text>
+
+        <!-- Row 2: Isolated Agents -->
+        <rect x="40" y="168" width="200" height="72" rx="8" fill="#ffffff" stroke="#2d3142" stroke-width="1.5" />
+        <text x="140" y="198" text-anchor="middle" font-family="Geist, sans-serif" font-size="14" font-weight="600" fill="#2d3142">Claude Code</text>
+        <text x="140" y="218" text-anchor="middle" font-family="Geist Mono, monospace" font-size="11" fill="#6c7280">TERMINAL · ZERO MEMORY</text>
+
+        <rect x="340" y="168" width="200" height="72" rx="8" fill="#ffffff" stroke="#2d3142" stroke-width="1.5" />
+        <text x="440" y="198" text-anchor="middle" font-family="Geist, sans-serif" font-size="14" font-weight="600" fill="#2d3142">Cursor IDE</text>
+        <text x="440" y="218" text-anchor="middle" font-family="Geist Mono, monospace" font-size="11" fill="#6c7280">LOCAL CONTEXT ONLY</text>
+
+        <rect x="640" y="168" width="200" height="72" rx="8" fill="#ffffff" stroke="#2d3142" stroke-width="1.5" />
+        <text x="740" y="198" text-anchor="middle" font-family="Geist, sans-serif" font-size="14" font-weight="600" fill="#2d3142">Codex CLI</text>
+        <text x="740" y="218" text-anchor="middle" font-family="Geist Mono, monospace" font-size="11" fill="#6c7280">BACKGROUND · ISOLATED</text>
+
+        <!-- Row 3: Outcome (Focal) -->
+        <rect x="240" y="312" width="400" height="72" rx="8" fill="#fdf2ee" stroke="#bf4520" stroke-width="2" />
+        <text x="440" y="342" text-anchor="middle" font-family="Geist, sans-serif" font-size="15" font-weight="600" fill="#bf4520">Inconsistent Code &amp; Rework</text>
+        <text x="440" y="364" text-anchor="middle" font-family="Geist Mono, monospace" font-size="11" fill="#2d3142">8–12 VIOLATIONS/PR · 3–5 REWORK CYCLES</text>
+
+        <!-- Connectors: Row 1 -> Row 2 -->
+        <line x1="140" y1="100" x2="140" y2="168" stroke="#6c7280" stroke-width="1.5" marker-end="url(#arrow-muted)" />
+        <line x1="440" y1="100" x2="440" y2="168" stroke="#6c7280" stroke-width="1.5" marker-end="url(#arrow-muted)" />
+        <line x1="740" y1="100" x2="740" y2="168" stroke="#6c7280" stroke-width="1.5" marker-end="url(#arrow-muted)" />
+
+        <!-- Connectors: Row 2 -> Row 3 (Orthogonal elbows r=8) -->
+        <path d="M 140 240 L 140 340 Q 140 348 148 348 L 240 348" fill="none" stroke="#bf4520" stroke-width="1.5" marker-end="url(#arrow-accent)" />
+        <line x1="440" y1="240" x2="440" y2="312" stroke="#bf4520" stroke-width="1.5" marker-end="url(#arrow-accent)" />
+        <path d="M 740 240 L 740 340 Q 740 348 732 348 L 640 348" fill="none" stroke="#bf4520" stroke-width="1.5" marker-end="url(#arrow-accent)" />
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

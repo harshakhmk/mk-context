@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meko v1: Unified Project Memory Architecture</title>
+  <style>
+    :root {
+      --paper: #f5f5f5;
+      --paper-2: #ffffff;
+      --ink: #2d3142;
+      --muted: #6c7280;
+      --soft: #9ca3af;
+      --rule: #e2e4e9;
+      --accent: #bf4520;
+      --accent-tint: #fdf2ee;
+      --link: #2b59c3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 24px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'Geist', system-ui, sans-serif;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    .eyebrow {
+      font-family: 'Geist Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 32px;
+      font-weight: 400;
+      margin: 0 0 20px 0;
+      line-height: 1.15;
+    }
+    .card {
+      background: var(--paper-2);
+      border: 1px solid var(--rule);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    svg { width: 100%; height: auto; display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="eyebrow">ARCHITECTURE V1 · AFTER MEKO</div>
+    <h1>One Memory, Every Coding Agent: Unified .meko/ Datapack</h1>
+    <div class="card">
+      <svg viewBox="0 0 880 460" role="img" aria-labelledby="meko-architecture-v1-title meko-architecture-v1-desc" xmlns="http://www.w3.org/2000/svg">
+        <title id="meko-architecture-v1-title">Meko v1: Unified Project Memory Architecture</title>
+        <desc id="meko-architecture-v1-desc">All coding agents and the PR review agent connect to a single .meko datapack holding standards, ADRs, memory, and traces.</desc>
+        <defs>
+          <marker id="arrow-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#2d3142" />
+          </marker>
+          <marker id="arrow-link" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b59c3" />
+          </marker>
+        </defs>
+
+        <!-- Top Focal Node: .meko/ Datapack -->
+        <rect x="200" y="28" width="480" height="84" rx="8" fill="#fdf2ee" stroke="#bf4520" stroke-width="2" />
+        <text x="440" y="60" text-anchor="middle" font-family="Geist, sans-serif" font-size="16" font-weight="600" fill="#bf4520">.meko/ Unified Datapack</text>
+        <text x="440" y="84" text-anchor="middle" font-family="Geist Mono, monospace" font-size="11" fill="#2d3142">STANDARDS · ADRS · LEARNED MEMORY · TRACES</text>
+
+        <!-- Middle Layer: Meko Agent Connect -->
+        <rect x="200" y="164" width="480" height="60" rx="8" fill="#ffffff" stroke="#2b59c3" stroke-width="1.5" />
+        <text x="440" y="190" text-anchor="middle" font-family="Geist, sans-serif" font-size="14" font-weight="600" fill="#2d3142">Meko Agent Connect Layer</text>
+        <text x="440" y="208" text-anchor="middle" font-family="Geist Mono, monospace" font-size="11" fill="#2b59c3">HOOKS · .CURSORRULES SYNC · CONTEXT PRIME</text>
+
+        <!-- Bottom Layer: Connected Agents -->
+        <rect x="40" y="292" width="180" height="72" rx="8" fill="#ffffff" stroke="#2d3142" stroke-width="1.5" />
+        <text x="130" y="322" text-anchor="middle" font-family="Geist, sans-serif" font-size="14" font-weight="600" fill="#2d3142">Claude Code</text>
+        <text x="130" y="342" text-anchor="middle" font-family="Geist Mono, monospace" font-size="11" fill="#6c7280">DESIGN + HOOKS</text>
+
+        <rect x="248" y="292" width="180" height="72" rx="8" fill="#ffffff" stroke="#2d3142" stroke-width="1.5" />
+        <text x="338" y="322" text-anchor="middle" font-family="Geist, sans-serif" font-size="14" font-weight="600" fill="#2d3142">Cursor IDE</text>
+        <text x="338" y="342" text-anchor="middle" font-family="Geist Mono, monospace" font-size="11" fill="#6c7280">FRONTEND · SYNCED</text>
+
+        <rect x="456" y="292" width="180" height="72" rx="8" fill="#ffffff" stroke="#2d3142" stroke-width="1.5" />
+        <text x="546" y="322" text-anchor="middle" font-family="Geist, sans-serif" font-size="14" font-weight="600" fill="#2d3142">Codex CLI</text>
+        <text x="546" y="342" text-anchor="middle" font-family="Geist Mono, monospace" font-size="11" fill="#6c7280">BACKEND · PRIMED</text>
+
+        <rect x="664" y="292" width="176" height="72" rx="8" fill="#ffffff" stroke="#2d3142" stroke-width="1.5" />
+        <text x="752" y="322" text-anchor="middle" font-family="Geist, sans-serif" font-size="14" font-weight="600" fill="#2d3142">PR Review Agent</text>
+        <text x="752" y="342" text-anchor="middle" font-family="Geist Mono, monospace" font-size="11" fill="#6c7280">0 VIOLATIONS</text>
+
+        <!-- Datapack <-> Connect Layer -->
+        <line x1="440" y1="112" x2="440" y2="164" stroke="#2b59c3" stroke-width="1.5" marker-start="url(#arrow-link)" marker-end="url(#arrow-link)" />
+
+        <!-- Connect Layer -> 4 Agents (Orthogonal fan-out) -->
+        <path d="M 280 224 L 280 250 Q 280 258 272 258 L 138 258 Q 130 258 130 266 L 130 292" fill="none" stroke="#2d3142" stroke-width="1.5" marker-end="url(#arrow-ink)" />
+        <path d="M 380 224 L 380 250 Q 380 258 372 258 L 346 258 Q 338 258 338 266 L 338 292" fill="none" stroke="#2d3142" stroke-width="1.5" marker-end="url(#arrow-ink)" />
+        <path d="M 500 224 L 500 250 Q 500 258 508 258 L 538 258 Q 546 258 546 266 L 546 292" fill="none" stroke="#2d3142" stroke-width="1.5" marker-end="url(#arrow-ink)" />
+        <path d="M 600 224 L 600 250 Q 600 258 608 258 L 744 258 Q 752 258 752 266 L 752 292" fill="none" stroke="#2d3142" stroke-width="1.5" marker-end="url(#arrow-ink)" />
+
+        <!-- Footer KPI Strip -->
+        <rect x="40" y="396" width="800" height="40" rx="6" fill="#f5f5f5" stroke="#e2e4e9" stroke-width="1" />
+        <text x="440" y="420" text-anchor="middle" font-family="Geist Mono, monospace" font-size="11" fill="#2d3142">OUTCOME: &lt;2 VIOLATIONS/PR (-83%) · 0–1 REWORK CYCLES (-80%) · 95% CROSS-AGENT CONSISTENCY</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

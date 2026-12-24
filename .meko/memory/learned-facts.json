@@ -1,0 +1,47 @@
+[
+  {
+    "id": "mem-001",
+    "key": "component-naming",
+    "value": "Use PascalCase + Component suffix for shared UI components (e.g., UserProfileComponent)",
+    "tags": [
+      "naming",
+      "react",
+      "frontend"
+    ],
+    "agent": "claude-code",
+    "session_id": "sess-init-001",
+    "timestamp": "2026-12-23T10:00:00.000Z",
+    "confidence": 1,
+    "source": "user_taught"
+  },
+  {
+    "id": "mem-002",
+    "key": "api-route-style",
+    "value": "API routes must use plural nouns in kebab-case and return { data, meta, error }",
+    "tags": [
+      "api",
+      "backend",
+      "conventions"
+    ],
+    "agent": "claude-code",
+    "session_id": "sess-init-001",
+    "timestamp": "2026-12-23T10:05:00.000Z",
+    "confidence": 1,
+    "source": "explicit"
+  },
+  {
+    "id": "mem-10d14245",
+    "key": "profile-component-pattern",
+    "value": "Use Compound Component pattern for UserProfileComponent per ADR-001",
+    "tags": [
+      "react",
+      "profile",
+      "adr-001"
+    ],
+    "agent": "claude-code",
+    "session_id": "sess-1798107215020",
+    "timestamp": "2026-12-24T10:13:35.022Z",
+    "confidence": 1,
+    "source": "explicit"
+  }
+]

@@ -1,0 +1,9 @@
+version: "1.0"
+name: "project-memory"
+description: "Unified memory for all coding agents (ContextCon Challenge 01)"
+created: "2026-12-23"
+agents:
+  - claude-code
+  - cursor
+  - codex
+schema_version: "1.0.0"

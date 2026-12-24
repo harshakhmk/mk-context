@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node connectors/claude-code/hooks/pre-edit.mjs"
+          }
+        ]
+      }
+    ]
+  },
+  "env": {
+    "MEKO_DATAPACK_PATH": ".meko",
+    "MEKO_AGENT_ID": "claude-code"
+  }
+}

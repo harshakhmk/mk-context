@@ -1,0 +1,12 @@
+{
+  "name": "meko-sdk",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Unified project memory SDK and CLI for coding agents",
+  "bin": {
+    "meko": "./cli/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test ../test/meko.test.mjs"
+  }
+}
